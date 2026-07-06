@@ -1,12 +1,15 @@
 <!-- Cabecera con badges de contacto -->
 <p align="center">
-  <a href="mailto:nadcyarvalal@gmail.com">
+  <a href="mailto:nadia28.carvajal@gmail.com">
     <img src="https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
   <a href="https://www.linkedin.com/in/nadia-carvajal-1763a2270">
     <img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
   <a href="https://github.com/Nady97">
+    <img src="https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+    <a href="https://github.com/Nady07">
     <img src="https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
 </p>
@@ -16,15 +19,13 @@
 
 ---
 
-## 👩‍💻 Sobre Mí
+## Sobre Mí
 
-Desarrolladora frontend con experiencia en la creación de interfaces funcionales, escalables y centradas en el usuario. Especializada en **React, Flutter y Laravel**, con participación activa en hackathones internacionales como **NASA Space Apps** y **Build With AI**.
-
-Colaboradora activa en comunidades tecnológicas locales (GDG Santa Cruz, Cursor, Yais) y en constante aprendizaje en áreas como ciencia de datos y computación en la nube.
+Desarrolladora frontend con experiencia en la creación de interfaces funcionales, escalables y centradas en el usuario. Especializada en **React, Flutter y Laravel**, con participación activa en hackathones  como **NASA Space Apps** y **Build With AI**. Colaboradora activa en comunidades tecnológicas locales (Cursor, Yais).
 
 ---
 
-## 🛠️ Stack Tecnológico
+## Stack Tecnológico
 
 ### Frontend
 <p>
@@ -57,7 +58,7 @@ Colaboradora activa en comunidades tecnológicas locales (GDG Santa Cruz, Cursor
 
 ---
 
-## 📁 Proyectos Destacados
+##  Proyectos Destacados
 
 | Proyecto | Descripción | Tecnologías | Enlace |
 |----------|-------------|-------------|--------|
@@ -70,7 +71,7 @@ Colaboradora activa en comunidades tecnológicas locales (GDG Santa Cruz, Cursor
 
 ---
 
-## 🏆 Logros en Hackathones
+##  Logros en Hackathones
 
 - **Participante** - Build With AI 2026 - App móvil con IA en Flutter
 - **Participante** - NASA Space Apps 2025 (Comet Coders) - Realidad Aumentada
@@ -80,7 +81,7 @@ Colaboradora activa en comunidades tecnológicas locales (GDG Santa Cruz, Cursor
 
 ---
 
-## 🤝 Comunidades y Voluntariado
+##  Comunidades y Voluntariado
 
 | Comunidad | Rol | Periodo |
 |-----------|-----|---------|
@@ -90,7 +91,7 @@ Colaboradora activa en comunidades tecnológicas locales (GDG Santa Cruz, Cursor
 
 ---
 
-## 📚 Formación Académica
+##  Formación Académica
 
 **Universidad Autónoma Gabriel René Moreno (UAGRM)**
 Licenciatura en Ingeniería de Sistemas (en curso)
@@ -105,16 +106,19 @@ Licenciatura en Ingeniería de Sistemas (en curso)
 
 ---
 
-## 📫 Contacto
+##  Contacto
 
 <p align="center">
-  <a href="mailto:nadcyarvalal@gmail.com">
+  <a href="mailto:nadia28.carvajal@gmail.com">
     <img src="https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
   <a href="https://www.linkedin.com/in/nadia-carvajal-1763a2270">
     <img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
   <a href="https://github.com/Nady97">
+    <img src="https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="https://github.com/Nady07">
     <img src="https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
 </p>
